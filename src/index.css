@@ -1,0 +1,26 @@
+@import url("https://fonts.googleapis.com/css2?family=Rubik+Bubbles&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+Symbols+2&display=swap");
+@import url("https://fonts.googleapis.com/css?family=Montserrat:400,700");
+@import url("https://fonts.cdnfonts.com/css/segoe-script");
+@import "tailwindcss";
+
+@theme {
+  /* --color-primary-100: #dcfce7;
+  --color-primary: #3b82f6;
+  --color-brand-50: #eff6ff;
+  --color-brand-500: #3b82f6;
+  --color-brand-900: #1e3a8a; */
+
+  --color-brand-600: #1d1a2e;
+  --color-accent-400: #f59e0b;
+  --color-accent-500: #d97706;
+
+  --color-success-400: #10b981;
+  --color-success-500: #059669;
+
+  --font-family-display: "Noto", "system-ui", sans-serif;
+  --color-brand-400: #11845b;
+  --color-brand-300: #05c168;
+  --color-brand-200: #7fdca4;
+  --color-secondary: #c7f6d1;
+}
